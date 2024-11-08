@@ -1,4 +1,5 @@
 ## User Profile Feature Overview📋
+
 The User Profile feature serves as a fundamental element of our application, allowing users to manage their personal information, account settings, and preferences. It enhances user engagement and ensures a streamlined and secure experience when interacting with the application.
 
 
