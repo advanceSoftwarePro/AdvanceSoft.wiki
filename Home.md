@@ -81,7 +81,7 @@ Node.js was chosen as the backend technology for the RentItOut platform because 
 The API is fully documented using Postman. You can access the API documentation by navigating to [API documentation](https://documenter.getpostmanom/view/36132853/2sA3XPC2vz?fbclid=IwZXh0bgNhZW0CMTAAAR0tcu44KIqRbp8HjjfAHRF1QnBkxzFu8aDxbYGTza4pRAlS5zytNN74sfM_aem_AWDZfjoZP2dm1OYWxrCSFApKQxj7LCv7K9Fj4wvIIK0pLRxTInh2JZzl8CrIi7Wgra5mWrNom5ehE6UdqLtPbkHe) once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
 ***
 ## Demo
-Click on the following link to watch the demo video [🎬 View Demo](https://github.com/Mohammad-Ak/GreenThumb/wiki/Demo%20Link) .
+Click on the following link to watch the demo video [🎬 View Demo]https://drive.google.com/file/d/1TfRCEKPFoEgMPdN9-fLmP1jod6cpZ0Yb/view?usp=sharing .
 ***
 
 ## UML Diagram
