@@ -48,7 +48,7 @@ The User Profile feature serves as a fundamental element of our application, all
 
 * **Input Fields:**
 > **Item ID:** The unique identifier of the item to be added to the wishlist.
-**Validation:**
+* **Validation:**
 > The application verifies that the item ID exists in the database.
 > Checks if the item is already in the user's wishlist to prevent duplicates.
 
@@ -67,7 +67,7 @@ The User Profile feature serves as a fundamental element of our application, all
 
 **Parameters:**
 >  **Item ID:** The unique identifier of the item to be removed from the wishlist.
- **Validation:**
+ * **Validation:**
 >  The application checks if the item exists in the user's wishlist before deletion.
 
 ***
@@ -78,7 +78,7 @@ The User Profile feature serves as a fundamental element of our application, all
 
 * **Input Fields:**
 > **Item ID:** The unique identifier of the item to be added to favorites.
-**Validation:**
+* **Validation:**
 > The application verifies that the item ID exists in the database.
 > Checks if the item is already in the user's favorites to prevent duplicates.
 
@@ -97,7 +97,7 @@ The User Profile feature serves as a fundamental element of our application, all
 
 * **Parameters:**
 > **Item ID:** The unique identifier of the item to be removed from favorites.
-**Validation:**
+* **Validation:**
 > The application checks if the item exists in the user's favorites before deletion.
 
 ***
@@ -109,7 +109,7 @@ The User Profile feature serves as a fundamental element of our application, all
 * **Input Fields:**
 > **Item ID:** The unique identifier of the item being rated.
 > **Rating:** The numerical rating given to the item, must be between 1 and 5.
-**Validation:**
+* **Validation:**
 > The application checks if the user is rating themselves and prevents it.
 > Ensures the rating value is between 1 and 5.
 
