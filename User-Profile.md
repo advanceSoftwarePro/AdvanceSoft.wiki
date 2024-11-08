@@ -129,7 +129,7 @@ The User Profile feature serves as a fundamental element of our application, all
 * **Parameters:**
 > **Rating ID:** The unique identifier of the rating to be updated.
 > **New Rating:** The updated numerical rating, must be between 1 and 5.
-**Validation:**
+* **Validation:**
 > The application checks if the new rating value is valid and ensures the user has authorization to update.
 
 ***
@@ -139,7 +139,7 @@ The User Profile feature serves as a fundamental element of our application, all
 
 * **Parameters:**
 > **Rating ID:** The unique identifier of the rating to be deleted.
-**Validation:**
+* **Validation:**
 > The application checks if the rating exists and belongs to the authenticated user.
 
 ***
