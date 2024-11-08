@@ -78,7 +78,7 @@ Node.js was chosen as the backend technology for the RentItOut platform because 
 **This file structure is well-organized for a Node.js application using the MVC architecture, promoting separation of concerns and maintainability. Each folder and file plays a crucial role in the application's functionality, making it easier for developers to work collaboratively and efficiently.**
 
 ## API Documentation🚀🪐🌌⭐
-The API is fully documented using Postman. You can access the API documentation by navigating to [API documentation](https://documenter.getpostmanom/view/36132853/2sA3XPC2vz?fbclid=IwZXh0bgNhZW0CMTAAAR0tcu44KIqRbp8HjjfAHRF1QnBkxzFu8aDxbYGTza4pRAlS5zytNN74sfM_aem_AWDZfjoZP2dm1OYWxrCSFApKQxj7LCv7K9Fj4wvIIK0pLRxTInh2JZzl8CrIi7Wgra5mWrNom5ehE6UdqLtPbkHe) once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
+The API is fully documented using Postman. You can access the API documentation by navigating to [API documentation](https://documenter.getpostman.com/view/39452147/2sAY52bK3T) once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
 ***
 ## Demo
 Click on the following link to watch the demo video [🎬 View Demo](https://drive.google.com/file/d/1TfRCEKPFoEgMPdN9-fLmP1jod6cpZ0Yb/view?usp=sharing) .
