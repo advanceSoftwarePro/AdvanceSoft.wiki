@@ -155,7 +155,7 @@ POST /messages/reply/5
 
 ### **Sending a Message to Admin👨‍💼**
 ```json
-POST /messages/send-to-admin
+POST /messages/sendToAdmin
 {
   "message_text": "I need help with my order or adding a new category."
 }
