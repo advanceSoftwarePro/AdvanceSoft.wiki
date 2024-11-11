@@ -50,7 +50,7 @@ The RentItOut project follows a modular architecture, ensuring scalability and m
 Node.js was chosen as the backend technology for the RentItOut platform because it can handle multiple requests at the same time, ensuring that user interactions and data transactions are processed in real time. Built on the V8 JavaScript engine, Node.js turns JavaScript into fast-running machine code, which is important for keeping the user experience responsive, especially when listing items and managing rentals. Using JavaScript throughout the development process helps developers work together better and reuse code. Additionally, npm (Node Package Manager) offers a large selection of libraries and tools that make development quicker and easier. Node.js is also designed to be scalable, allowing the platform to grow with an increasing number of users and features while managing many connections at once. Finally, the active Node.js community provides plenty of resources, tutorials, and tools, which are essential for solving problems and sharing ideas, ultimately contributing to the success of the project.
 ***
 ## File Structure
-![image](https://github.com/user-attachments/assets/d1185d4b-f020-41bd-a195-f281f64ba09e)
+![Screenshot 2024-11-02 120656](https://github.com/user-attachments/assets/59a14e4d-c74e-4599-984c-ee083ed1ebd4)
 
 ### Detailed Description of Key Files
 * **.vscode/settings.json**: This file holds settings specific to the Visual Studio Code editor, allowing developers to configure the editor for optimal project work.
@@ -85,7 +85,7 @@ Click on the following link to watch the demo video [🎬 View Demo](https://dri
 ***
 
 ## UML Diagram
-![dbfinl pgerd](https://github.com/user-attachments/assets/cc634068-2b17-4db5-a3bd-5082832bbb7a)
+![382468494-cc634068-2b17-4db5-a3bd-5082832bbb7a](https://github.com/user-attachments/assets/fd1d8ca0-67cb-4338-bfaa-c87c37eb065e)
 ***
 
 The RentItOut platform is designed to facilitate peer-to-peer rentals, focusing on items that users can list, rent, and manage. Each item includes essential details such as location, description, and availability status. Users can create profiles, list items for rent, and interact with each other by managing bookings and reviews. The system allows users to communicate and negotiate terms for their rentals through a secure messaging feature.
