@@ -1,6 +1,6 @@
 
 #      Welcome to the Rental Platform for Everyday Items wiki🚗
-![b713629f-d94e-4563-b7dd-c992288c4fc5](https://github.com/user-attachments/assets/dc6ccdbf-eaec-425e-b036-76c4edc46ff3)
+![b713629f-d94e-4563-b7dd-c992288c4fc5](https://github.com/user-attachments/assets/3197d029-7d22-46fc-a1d3-faff73395db2)
 
 ***
  ## Overview
